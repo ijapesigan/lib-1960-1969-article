@@ -1,7 +1,7 @@
 lib-1960-1969-article
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-04 04:08:01
+2026-12-06 03:17:40
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -21,6 +21,14 @@ data-entry-spacing="0" data-line-spacing="2">
 
 Browne, M. W. (1969). Precision of prediction. *ETS Research Bulletin
 Series*, *1969*(2). <https://doi.org/10.1002/j.2333-8504.1969.tb00748.x>
+
+</div>
+
+<div id="ref-Darlington-1968" class="csl-entry">
+
+Darlington, R. B. (1968). Multiple regression in psychological research
+and practice. *Psychological Bulletin*, *69*(3), 161–182.
+<https://doi.org/10.1037/h0025471>
 
 </div>
 
@@ -56,11 +64,52 @@ Neurology, Neurosurgery & Psychiatry*, *23*(1), 56–62.
 
 </div>
 
+<div id="ref-Joreskog-1967" class="csl-entry">
+
+Jöreskog, K. G. (1967). Some contributions to maximum likelihood factor
+analysis. *Psychometrika*, *32*(4), 443–482.
+<https://doi.org/10.1007/bf02289658>
+
+</div>
+
+<div id="ref-Joreskog-1969" class="csl-entry">
+
+Jöreskog, K. G. (1969). A general approach to confirmatory maximum
+likelihood factor analysis. *Psychometrika*, *34*(2), 183–202.
+<https://doi.org/10.1007/bf02289343>
+
+</div>
+
+<div id="ref-Kaiser-Dickman-1962" class="csl-entry">
+
+Kaiser, H. F., & Dickman, K. (1962). Sample and population score
+matrices and sample correlation matrices from an arbitrary population
+correlation matrix. *Psychometrika*, *27*(2), 179–182.
+<https://doi.org/10.1007/bf02289635>
+
+</div>
+
 <div id="ref-Kalman-1960" class="csl-entry">
 
 Kalman, R. E. (1960). A new approach to linear filtering and prediction
 problems. *Journal of Basic Engineering*, *82*(1), 35–45.
 <https://doi.org/10.1115/1.3662552>
+
+</div>
+
+<div id="ref-Morgan-Sonquist-1963" class="csl-entry">
+
+Morgan, J. N., & Sonquist, J. A. (1963). Problems in the analysis of
+survey data, and a proposal. *Journal of the American Statistical
+Association*, *58*(302), 415–434.
+<https://doi.org/10.1080/01621459.1963.10500855>
+
+</div>
+
+<div id="ref-Scott-1966" class="csl-entry">
+
+Scott, J. T. (1966). Factor analysis and regression. *Econometrica*,
+*34*(3), 552. <https://doi.org/10.2307/1909769>
 
 </div>
 
