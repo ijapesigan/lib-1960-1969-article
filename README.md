@@ -1,7 +1,7 @@
 lib-1960-1969-article
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-08 20:06:07
+2026-12-12 17:04:34
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -21,6 +21,15 @@ data-entry-spacing="0" data-line-spacing="2">
 
 Browne, M. W. (1969). Precision of prediction. *ETS Research Bulletin
 Series*, *1969*(2). <https://doi.org/10.1002/j.2333-8504.1969.tb00748.x>
+
+</div>
+
+<div id="ref-Culver-1966" class="csl-entry">
+
+Culver, W. J. (1966). On the existence and uniqueness of the real
+logarithm of a matrix. *Proceedings of the American Mathematical
+Society*, *17*(5), 1146–1151.
+<https://doi.org/10.1090/s0002-9939-1966-0202740-6>
 
 </div>
 
